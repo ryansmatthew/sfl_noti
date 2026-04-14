@@ -1,0 +1,34 @@
+{
+  "sent_event_ids": {
+    "group:ready:resource:Sunstone:29473578": 1776141022798,
+    "group:ready:resource:Crimstone:29590630|ready:resource:Crimstone:29590630|ready:resource:Gold:29590630|ready:resource:Gold:29590630|ready:resource:Gold:29590630|ready:resource:Gold:29590630|ready:resource:Gold:29590630|ready:resource:Gold:29590630|ready:resource:Iron:29590630|ready:resource:Iron:29590630|ready:resource:Oil:29590630": 1776141022798,
+    "group:ready:resource:Crimstone:29590933": 1776141022798,
+    "group:ready:resource:Iron:29592968": 1776141022798,
+    "group:ready:resource:Iron:29592969|ready:resource:Iron:29592969|ready:resource:Iron:29592969|ready:resource:Iron:29592969|ready:resource:Iron:29592969": 1776141022798,
+    "group:ready:resource:Stone:29599908|ready:resource:Stone:29599908|ready:resource:Stone:29599908|ready:resource:Stone:29599908|ready:resource:Stone:29599908|ready:resource:Stone:29599908": 1776141022798,
+    "group:ready:resource:Stone:29601637": 1776141022798,
+    "group:ready:animal:Chicken:29601876|ready:animal:Chicken:29601877": 1776141022798,
+    "group:ready:resource:Iron:29601940|ready:resource:Iron:29601940|ready:resource:Iron:29601940": 1776141022798,
+    "group:ready:daily:Maneki Neko:29602080|ready:daily:Pirate Chest:29602080": 1776141022798,
+    "group:ready:flower:Purple Gladiolus:29602350|ready:vip_chest:VIP Chest:29602350": 1776141022798,
+    "group:ready:flower:Purple Gladiolus:29602351|ready:vip_chest:VIP Chest:29602351": 1776141068226,
+    "group:ready:flower:Purple Gladiolus:29602352|ready:vip_chest:VIP Chest:29602352": 1776141126394,
+    "group:ready:flower:Purple Gladiolus:29602353|ready:vip_chest:VIP Chest:29602353": 1776141186958,
+    "group:ready:flower:Purple Gladiolus:29602354|ready:vip_chest:VIP Chest:29602354": 1776141247303,
+    "group:ready:cooking:Mashed Potato:29602354|ready:flower:Purple Gladiolus:29602354|ready:resource:Stone:29602354|ready:resource:Stone:29602354|ready:resource:Stone:29602354|ready:resource:Stone:29602354|ready:resource:Stone:29602354|ready:vip_chest:VIP Chest:29602354": 1776141287991,
+    "group:ready:flower:Purple Gladiolus:29602355|ready:resource:Stone:29602354|ready:resource:Stone:29602354|ready:resource:Stone:29602354|ready:resource:Stone:29602354|ready:resource:Stone:29602354|ready:vip_chest:VIP Chest:29602355": 1776141308863,
+    "group:ready:flower:Purple Gladiolus:29602355|ready:vip_chest:VIP Chest:29602355": 1776141329691,
+    "group:ready:flower:Purple Gladiolus:29602356|ready:vip_chest:VIP Chest:29602356": 1776141370357,
+    "group:ready:flower:Purple Gladiolus:29602357|ready:vip_chest:VIP Chest:29602357": 1776141432114,
+    "group:ready:cooking:Mashed Potato:29602366": 1776141991046,
+    "group:ready:resource:Tree:29602371|ready:resource:Tree:29602371|ready:resource:Tree:29602371|ready:resource:Tree:29602371|ready:resource:Tree:29602371|ready:resource:Tree:29602371|ready:resource:Tree:29602371|ready:resource:Tree:29602371|ready:resource:Tree:29602371|ready:resource:Tree:29602371|ready:resource:Tree:29602371|ready:resource:Tree:29602371|ready:resource:Tree:29602371|ready:resource:Tree:29602371|ready:resource:Tree:29602371|ready:resource:Tree:29602371|ready:resource:Tree:29602371|ready:resource:Tree:29602372|ready:resource:Tree:29602372": 1776142329757,
+    "group:ready:fruit:Lemon:29602395": 1776143719338,
+    "group:ready:fruit:Lemon:29602395|ready:fruit:Lemon:29602395|ready:fruit:Lemon:29602395|ready:fruit:Lemon:29602395|ready:fruit:Lemon:29602395": 1776143759936
+  },
+  "last_run_at": 1776144832474,
+  "snapshots": {
+    "sick_animals": {},
+    "completed_trades": {},
+    "social_projects": {}
+  }
+}
