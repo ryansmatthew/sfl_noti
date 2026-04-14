@@ -23,9 +23,13 @@
     "group:ready:cooking:Mashed Potato:29602366": 1776141991046,
     "group:ready:resource:Tree:29602371|ready:resource:Tree:29602371|ready:resource:Tree:29602371|ready:resource:Tree:29602371|ready:resource:Tree:29602371|ready:resource:Tree:29602371|ready:resource:Tree:29602371|ready:resource:Tree:29602371|ready:resource:Tree:29602371|ready:resource:Tree:29602371|ready:resource:Tree:29602371|ready:resource:Tree:29602371|ready:resource:Tree:29602371|ready:resource:Tree:29602371|ready:resource:Tree:29602371|ready:resource:Tree:29602371|ready:resource:Tree:29602371|ready:resource:Tree:29602372|ready:resource:Tree:29602372": 1776142329757,
     "group:ready:fruit:Lemon:29602395": 1776143719338,
-    "group:ready:fruit:Lemon:29602395|ready:fruit:Lemon:29602395|ready:fruit:Lemon:29602395|ready:fruit:Lemon:29602395|ready:fruit:Lemon:29602395": 1776143759936
+    "group:ready:fruit:Lemon:29602395|ready:fruit:Lemon:29602395|ready:fruit:Lemon:29602395|ready:fruit:Lemon:29602395|ready:fruit:Lemon:29602395": 1776143759936,
+    "group:ready:animal:Chicken:29602595": 1776159133283,
+    "group:ready:fruit:Lemon:29602635": 1776159133283,
+    "group:ready:fruit:Lemon:29602641|ready:fruit:Lemon:29602641|ready:fruit:Lemon:29602641|ready:fruit:Lemon:29602641|ready:fruit:Lemon:29602641": 1776159133283,
+    "group:ready:crop:Beetroot:29602647|ready:crop:Beetroot:29602647|ready:crop:Beetroot:29602647|ready:crop:Beetroot:29602647|ready:crop:Beetroot:29602647|ready:crop:Beetroot:29602647|ready:crop:Beetroot:29602647|ready:crop:Beetroot:29602647|ready:crop:Beetroot:29602647|ready:crop:Beetroot:29602647|ready:crop:Beetroot:29602647|ready:crop:Beetroot:29602647|ready:crop:Beetroot:29602647|ready:crop:Beetroot:29602647|ready:crop:Beetroot:29602647|ready:crop:Beetroot:29602647|ready:crop:Beetroot:29602647|ready:crop:Beetroot:29602647|ready:crop:Beetroot:29602647|ready:crop:Beetroot:29602647|ready:crop:Beetroot:29602647|ready:crop:Beetroot:29602647|ready:crop:Beetroot:29602647|ready:crop:Beetroot:29602647|ready:crop:Beetroot:29602647|ready:crop:Beetroot:29602647|ready:crop:Beetroot:29602647|ready:crop:Beetroot:29602647|ready:crop:Beetroot:29602647|ready:crop:Beetroot:29602647|ready:crop:Beetroot:29602647|ready:crop:Beetroot:29602648|ready:crop:Beetroot:29602648|ready:crop:Beetroot:29602648|ready:crop:Beetroot:29602648": 1776159133283
   },
-  "last_run_at": 1776144832474,
+  "last_run_at": 1776159781932,
   "snapshots": {
     "sick_animals": {},
     "completed_trades": {},

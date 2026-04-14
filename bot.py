@@ -1,9 +1,11 @@
 import argparse
 import os
 import time
+import threading
 
 import requests
 from dotenv import load_dotenv
+from flask import Flask, jsonify
 
 from core import BASE_DIR, SFLClient, create_notification_body, group_by_ready_time_window
 from state import load_runtime_state, save_state
@@ -11,6 +13,29 @@ from utils import now_ms
 
 
 load_dotenv(os.path.join(BASE_DIR, ".env"))
+
+app = Flask(__name__)
+
+# Global vars để share status
+bot_status = {
+    "last_run_at": 0,
+    "last_checked_items": 0,
+    "errors": [],
+    "uptime": 0
+}
+
+@app.route('/status')
+def status():
+    return jsonify({
+        "status": "running",
+        "last_run_at": bot_status["last_run_at"],
+        "last_checked_items": bot_status["last_checked_items"],
+        "uptime_seconds": int((now_ms() - bot_status["uptime"]) / 1000),
+        "recent_errors": bot_status["errors"][-5:]  # Last 5 errors
+    })
+
+def run_web_server(port=5000):
+    app.run(host='0.0.0.0', port=port, debug=False)
 
 
 def build_ready_event_id(item):
@@ -52,6 +77,7 @@ def build_ready_groups(items):
 
 
 def check_and_notify(client):
+    global bot_status
     started_at = now_ms()
     state = load_runtime_state()
     sent_event_ids = state["sent_event_ids"]
@@ -126,6 +152,8 @@ def check_and_notify(client):
     state["last_run_at"] = started_at
     prune_sent_event_ids(sent_event_ids, started_at, 14 * 24 * 60 * 60 * 1000)
     save_state(state)
+    bot_status["last_run_at"] = started_at
+    bot_status["last_checked_items"] = len(processed_items)
     print(f"[run] checked {len(processed_items)} items at {started_at}")
 
 
@@ -137,6 +165,12 @@ def main():
     interval_ms = int(os.getenv("SFL_CHECK_INTERVAL_MS", "60000"))
     client = SFLClient()
 
+    # Start web server in background thread
+    bot_status["uptime"] = now_ms()
+    web_thread = threading.Thread(target=run_web_server, daemon=True)
+    web_thread.start()
+    print("[web] UI started on http://localhost:5000/status")
+
     check_and_notify(client)
     if args.once:
         return
@@ -147,6 +181,7 @@ def main():
         try:
             check_and_notify(client)
         except Exception as error:
+            bot_status["errors"].append(str(error))
             print(f"[bot] Check failed: {error}")
 
 
